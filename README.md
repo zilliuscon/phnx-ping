@@ -1,3 +1,5 @@
+this is a vibecoded plugin
+
 # Custom Ping for Discord Phoenix (Sunbird)
 
 Plays a sound file of your choice when you get a DM or mention. Desktop only (Windows, macOS, Linux).
